@@ -1,9 +1,9 @@
 # 📊 Análisis y Predicción del Riesgo de Cierres de Negocios
 
 > Proyecto Final — Grandes Volúmenes de Datos  
-> Grado en Ingeniería Informática · Universidad Europea de Madrid  
+> Grado en Ingeniería Informática
 > **Grupo 3:** Iván Barroso Serrano · Alejandro Ortega Núñez  
-> Dirigido por: Gonzalo Blázquez Gil · Curso 2025-2026
+
 
 ---
 
